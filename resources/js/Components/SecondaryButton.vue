@@ -1,10 +1,12 @@
 <script setup lang="ts">
-defineProps({
-    type: {
-        type: String,
-        default: "button",
+withDefaults(
+    defineProps<{
+        type?: "button" | "submit" | "reset";
+    }>(),
+    {
+        type: "button",
     },
-});
+);
 </script>
 
 <template>
